@@ -1,0 +1,7 @@
+ computed: {
+  calculatedValue() {
+    return this.selectedFields.reduce((sum, field) => {
+      return sum + Number(field.value || 0);
+    }, 0);
+  }
+}
